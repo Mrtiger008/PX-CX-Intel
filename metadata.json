@@ -1,0 +1,7 @@
+{
+  "name": "PX-CX Conversation Intelligence",
+  "description": "An expert-level tool for analyzing Product Experience (PX) and Customer Experience (CX) audio recordings. It provides multi-language detection, verbatim transcription, professional translation, structured summaries, and deep sentiment/risk analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
